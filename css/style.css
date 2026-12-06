@@ -1,0 +1,259 @@
+@import url("https://fonts.googleapis.com/css2?family=Andada+Pro:ital,wght@0,400..840;1,400..840&family=Archivo:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --brand-color: #f1a5b1;
+
+  --dark: #0b0a0a;
+
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: "Archivo", sans-serif;
+  background: url('/image/wallpaper.png');
+  display: flex;
+  justify-content: center;
+  position: relative;
+  flex-direction: column;
+  /* margin-left: auto;
+  margin-left: auto; */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+
+
+}
+
+img.logo {
+    margin-top: 1%;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Andada Pro", serif;
+
+}
+
+
+nav.containermenu {
+  DISPLAY: flex;
+  justify-content: space-around;
+  flex-direction: row-reverse;
+    align-items: baseline;
+    
+}
+.meuscontainer {
+  display: flex;
+  position: relative;
+  margin: 10px;
+}
+
+ a {
+  display: flex;
+  justify-content: space-around;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+ .meucontainer img {
+  background-color: color-mix(in srgb, var(--icon-color, var(--white)) 10%, transparent);
+  width: 20px;
+
+
+}
+
+ ul {
+  list-style-type: none;
+  display: flex;
+  position: relative;
+  margin: 10px;
+  gap: 20px;
+
+}
+ ul li:hover{
+  background: gray;
+  border:1px solid black;
+}
+nav li {
+  background-color: color-mix(in srgb, var(--icon-color, var(--white)) 10%, transparent);
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  border-radius: 48%;
+  border: 1px solid white;
+  flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  align-self: center;
+  text-align: center;
+  justify-content: space-evenly;
+
+
+}
+
+.sessaoPrinpal {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    gap: 9%;
+
+}
+
+.texto{ 
+     color: white;
+    white-space: normal;
+        margin-top: 0;
+    margin-bottom: 1rem;
+    width: 24em;
+
+}
+    
+.containerbotao{
+  display: flex;
+  justify-content:flex-start;
+  gap:2rem;
+  position: relative;
+  margin:auto;
+      height: 3rem;
+}
+
+.containerbotao a{
+  text-decoration: none;
+    text-transform: uppercase;
+ 
+ width: 50%;
+    display: flex;
+}
+
+
+  .botaoDois,.botaoUm{
+    transition: ease-in 0.03s;
+  }
+.botaoUm,.botaoUm a{
+  background: #f1a5b1;
+  width: 10rem;
+  height: auto;
+  color: #0b0a0a;
+  font-weight:500;
+  text-transform: uppercase;
+  
+}
+.botaoDois{
+  border: 1px solid #f1a5b1;
+  color: #ffffff;
+}
+
+.botaoDois:hover,.botaoUm:hover{
+    background: #f1a5b1;
+      color: #0b0a0a;
+      font-weight: bold;
+      text-decoration: underline 2px ;
+      transform: matrix3d(1.1);
+      transform: scale(1.2);
+        translate:ease-in 0.03s;}
+
+.imgs:hover{
+  transform: scale(1.2);
+  background-color:blue;
+  translate: ease-in 0.03s;
+  
+}
+/* =========================================
+  MOBILE (Padrão / Base: até 767px)
+   ========================================= */
+
+   @media (min-width: 480px) and (max-width:767px)  {
+   .container {
+  width: 100%;
+  padding: 16px;
+}
+
+.containerbotao a {
+
+    width: 200px;
+    font-size: 0.7rem;
+}
+ .texto p, .texto h2{
+      font-size: 0.9rem;
+    }
+.sessaoPrinpal{
+      display: flex;
+      position: relative;
+      flex-wrap: wrap-reverse;
+      flex-direction: column-reverse;
+    }
+ 
+  }
+
+  
+/* =========================================
+    TABLET (A partir de 768px)
+   ========================================= */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 24px;}
+
+    .texto p{
+      font-size: 0.9rem;
+    }
+    .sessaoPrinpal{
+      display: flex;
+      position: relative;
+      flex-wrap: wrap-reverse;
+      flex-direction: column-reverse;
+    }
+  
+}
+
+/* =========================================
+ DESKTOP (A partir de 1024px)
+   ========================================= */
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1140px;
+    padding: 32px;
+  }
+   .texto p{
+font-size: 0.9rem;
+        width: 294px;
+    
+      
+    }
+
+    .containerbotao a {
+    text-decoration: none;
+    text-transform: uppercase;
+    width: 50%;
+    display: flex;
+    width: 157px;
+    font-size: 0.9rem;
+}
+    
+  
+}
+
+/* =========================================
+   4. TELAS GRANDES / ULTRAWIDE (Opcional: 1440px+)
+   ========================================= */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1320px;
+  }
+}
